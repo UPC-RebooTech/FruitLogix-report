@@ -20,10 +20,74 @@ El objetivo de estas entrevistas es probar las aplicaciones con personas pertene
 4.	¿Qué tan intuitivo te resulta acceder a conversar con el distribuidor desde la lista de mensajes o desde la misma orden para coordinar la llegada del camión y horarios de recojo?
 5.	Comparado con coordinar pedidos y recojos por llamadas o WhatsApp libre, ¿sientes que este flujo centralizado te ahorra tiempo o reduce confusiones de despacho?
 
+
+**Clientes comerciales:**
+
+Para este segmento, la sesión de validación se enfoca en la experiencia de uso de la aplicación móvil multiplataforma desarrollada con Flutter. Se considera la descarga e instalación de la aplicación mediante Firebase App Distribution y la interacción con las funcionalidades relacionadas con la gestión de compras, el seguimiento de pedidos y la administración de la cuenta comercial.
+
+**User Flows considerados para la validación:**
+
+- Registro de usuario e inicio de sesión.
+- Consulta de indicadores en el Dashboard.
+- Exploración del catálogo comercial y selección de productos.
+- Revisión del carrito y registro de un pedido.
+- Consulta de pedidos activos, historial y trazabilidad.
+- Exploración de las funcionalidades de seguimiento e incidencias.
+- Consulta de facturas, saldos pendientes y opciones de suscripción.
+- Consulta y edición del perfil comercial.
+
+**Preguntas de validación:**
+
+1. Al ingresar a la aplicación y revisar el panel principal, ¿consideras que la información mostrada sobre tus pedidos activos, entregas en tránsito y pagos pendientes es suficiente para conocer el estado general de tus compras, o agregarías algún dato importante para tu negocio?
+2. Al navegar por el catálogo de frutas y revisar los productos disponibles, ¿la información presentada te permite elegir adecuadamente qué comprar, o necesitarías conocer características adicionales antes de agregarlos al carrito?
+3. Durante el proceso de selección de productos, revisión del carrito y confirmación de un pedido, ¿qué tan claro te resulta el procedimiento? ¿Encontraste algún paso confuso o información que consideres necesaria antes de confirmar tu compra?
+4. Al consultar el seguimiento de un envío y revisar los estados de entrega, ¿la información presentada te permitiría organizar la recepción de la mercadería en tu negocio? ¿Qué otros datos necesitarías para tener mayor confianza en el proceso?
+5. Al consultar y modificar los datos de tu perfil, como el nombre del responsable, los datos del negocio y la información de contacto, ¿consideras que el proceso es claro y sencillo? ¿Qué otros datos o configuraciones necesitarías administrar desde esta sección?
+6. Al revisar las facturas, montos y estados de pago de tus pedidos, ¿la información que muestra la aplicación te ayudaría a llevar el control de tus compras? ¿Qué información financiera adicional necesitarías?
+7. En una escala del 1 al 5, donde 1 representa totalmente en desacuerdo y 5 representa totalmente de acuerdo, indica tu nivel de acuerdo con las siguientes afirmaciones:
+    - "Me resultó claro y sencillo explorar el catálogo, seleccionar productos y realizar un pedido desde la aplicación".
+    - "La información de seguimiento y estado de los pedidos me ayudaría a organizar mejor la recepción de mercadería en mi negocio".
+
+
 ### 4.3.2. Registro de entrevistas
 URL de las entrevistas: https://drive.google.com/file/d/1w0Mo4FoCXfyr-G8KAebsLMfk5TKq_PfO/view?usp=drive_link
 
 ### Segmento objetivo: Clientes Comerciales
+
+
+| Campo | ![Entrevista 1](../assets/entrevistas/EntrevistaValidacion_Sebastian.png) <br/>Entrevista 1 |
+|---|---|
+| **Nombre** | Sebastián Isaac Delgado Villanueva |
+| **Edad** | 21 años |
+| **Distrito** | Miraflores |
+| **Fecha** | 28/11/2026 |
+| **Entrevistador** | César Marín |
+| **Timing de inicio** | 00:00:00 (grabación original) |
+| **Duración** | 23 minutos y 46 segundos |
+| **Enlace del video** | Pendiente de incorporación |
+
+**Resumen – Sebastián Isaac Delgado Villanueva**
+
+Durante la entrevista realizada a Sebastián Isaac Delgado Villanueva, cliente comercial de 21 años, se identificó que uno de los principales problemas relacionados con el abastecimiento de frutas es la falta de comunicación eficiente con sus proveedores y distribuidores. El entrevistado manifestó que utiliza principalmente canales tradicionales como WhatsApp y Facebook para gestionar sus compras, lo que ocasiona demoras en las respuestas, incertidumbre sobre el estado de los pedidos y dificultades para gestionar la recepción de productos que presentan problemas de calidad.
+
+Como parte de la sesión de validación, el entrevistado descargó e instaló la aplicación móvil multiplataforma de FruitLogix mediante Firebase App Distribution desde su dispositivo móvil. Posteriormente, realizó el registro de su cuenta, exploró el Dashboard, consultó el catálogo comercial, seleccionó productos y registró un pedido, además de revisar las funcionalidades de trazabilidad, pagos, incidencias, suscripción y gestión del perfil comercial.
+
+Respecto al Dashboard, Sebastián consideró que la información presentada sobre los pedidos activos, el seguimiento de las entregas y los pagos pendientes resulta suficiente para conocer el estado general de sus compras. En relación con el catálogo comercial, valoró positivamente la disponibilidad de información sobre los productos, proveedores, precios por kilogramo y cantidades mínimas de compra. Sin embargo, sugirió incorporar información comercial adicional de los proveedores, como el RUC y su identificación comercial, con la finalidad de contar con mayores elementos de referencia antes de realizar una compra.
+
+Durante el proceso de creación del pedido, manifestó que la selección de productos y el registro de información relacionada con la dirección y fecha de entrega le resultaron claros. Asimismo, consideró útil la funcionalidad de trazabilidad para conocer el estado de sus pedidos, aunque inicialmente requirió una explicación sobre el significado de dicho término. También sugirió especificar el tipo de comprobante de pago asociado a la etapa de facturación, diferenciando entre una boleta y una factura.
+
+En cuanto a la gestión del perfil comercial, consideró adecuados los datos solicitados por la aplicación, pero recomendó utilizar una denominación más inclusiva para el campo "Razón social", considerando las diferencias entre las personas naturales con negocio y las personas jurídicas. Respecto a la gestión de pagos, expresó que la información sobre deudas pendientes y fechas de vencimiento sería suficiente para llevar el control de sus obligaciones comerciales.
+
+Finalmente, el entrevistado calificó con 4 de 5 la claridad y facilidad del proceso de exploración del catálogo, selección de productos y registro de pedidos. Asimismo, otorgó una puntuación de 5 de 5 a la utilidad de la información de seguimiento para organizar la recepción de mercadería en su negocio. Estos resultados evidencian una percepción favorable de las funcionalidades evaluadas y permiten identificar oportunidades de mejora relacionadas con la claridad de la información y la adecuación de la terminología al contexto comercial del usuario.
+
+**Resultados de la evaluación del entrevistado**
+
+| Afirmación | Puntuación | Nivel de acuerdo |
+|---|---|---|
+| Me resultó claro y sencillo explorar el catálogo, seleccionar productos y realizar un pedido desde la aplicación. | 4/5 | De acuerdo |
+| La información de seguimiento y estado de los pedidos me ayudaría a organizar mejor la recepción de mercadería en mi negocio. | 5/5 | Totalmente de acuerdo |
+
+
 
 ### Segmento objetivo: Productores Agrícolas
 
@@ -51,3 +115,136 @@ Durante la entrevista realizada a Sheila Rosales, productora agrícola de 42 añ
 **Resumen – Monica Bustinza**
 
 Durante la entrevista a Monica Bustinza, distribuidora de frutas de 32 años, se pudo probar tanto la Landing Page de FruitLogix como la aplicación en Jetpack Compose orientada a distribuidores. Respecto a la Landing Page, a Monica le gustó el diseño, y consideró que la información era completa y explicaba adecuadamente lo necesario para operar como distribuidora. Posterior a ello, se mostró la aplicación, frente a la cual Monica respondió que proporciona un flujo claro y rápido, reduciendo errores frente al uso de papeles. Igualmente, dejó sugerencias como añadir un canal de comunicación directa con el productor para consultar detalles específicos por presentaciones de productos antes de seleccionar al proveedor, así como incluir información indispensable respecto al conductor como la configuración de temperatura, hora de llegada y datos personales antes de seleccionarlo.
+
+
+### 4.3.3. Evaluaciones según heurísticas
+
+La evaluación según heurísticas tiene como finalidad identificar oportunidades de mejora en la experiencia de usuario de las aplicaciones móviles de FruitLogix, considerando los principios de usabilidad, diseño inclusivo y arquitectura de información. Los hallazgos se obtienen a partir de la observación de las interacciones realizadas durante las sesiones de validación y de la retroalimentación proporcionada por los participantes.
+
+#### Segmento objetivo: Clientes Comerciales
+
+**UX Heuristics & Principles Evaluation**
+
+*Usability - Inclusive Design - Information Architecture*
+
+| Campo | Información |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | 1ACC0238 Aplicaciones para Dispositivos Móviles |
+| NRC | 4949 |
+| Auditor | RebooTech – César Marín |
+| Cliente | Sebastián Isaac Delgado Villanueva |
+| Aplicación evaluada | FruitLogix – Aplicación móvil multiplataforma |
+| Fecha de evaluación | 28/11/2026 |
+
+**Tareas a evaluar**
+
+El alcance de la evaluación incluye la revisión de las siguientes tareas:
+
+1. Registro de un nuevo usuario y acceso a la aplicación.
+2. Consulta de indicadores comerciales en el Dashboard.
+3. Exploración del catálogo y selección de productos.
+4. Revisión del carrito y registro de un pedido.
+5. Consulta de pedidos y trazabilidad.
+6. Exploración de las secciones de pagos e incidencias.
+7. Consulta y exploración de la edición del perfil comercial.
+
+No están incluidas en esta sesión de evaluación las siguientes tareas:
+
+1. Confirmación efectiva de la recepción de un pedido despachado.
+2. Seguimiento de una entrega en tránsito con lecturas de sensores.
+3. Registro efectivo de una incidencia asociada a una entrega.
+4. Procesamiento de pagos y contratación de una suscripción.
+5. Evaluación de la Landing Page.
+
+**Escala de severidad**
+
+| Nivel | Descripción |
+|---|---|
+| 1 | Problema superficial: puede ser superado fácilmente por el usuario y no afecta de forma significativa la ejecución de las tareas. |
+| 2 | Problema menor: genera dificultades o incertidumbre durante la interacción y puede requerir una mejora en una siguiente versión. |
+| 3 | Problema mayor: dificulta considerablemente la ejecución de las tareas y requiere una corrección de alta prioridad. |
+| 4 | Problema muy grave: impide al usuario continuar con el uso de la aplicación y requiere una corrección inmediata. |
+
+**Tabla resumen**
+
+| # | Problema | Severidad | Heurística o principio afectado |
+|---|---|---|---|
+| 1 | Información comercial limitada de los proveedores en el catálogo. | 2 | Information Architecture: Is it valuable? |
+| 2 | Dificultad inicial para comprender el término "Trazabilidad". | 2 | Usability: Correspondencia entre el sistema y el mundo real. |
+| 3 | Falta de especificación del tipo de comprobante de pago en la etapa de facturación. | 2 | Usability: Visibilidad del estado del sistema. |
+| 4 | Uso de una etiqueta comercial que puede generar ambigüedad según el tipo de contribuyente. | 2 | Inclusive Design: Considerar la situación del usuario. |
+
+**Descripción de problemas**
+
+**PROBLEMA #1: Información comercial limitada de los proveedores en el catálogo**
+
+**Severidad:** 2
+
+**Heurística afectada:** Information Architecture – Is it valuable?
+
+**Problema:**
+
+Durante la exploración del catálogo comercial, el entrevistado valoró positivamente la información disponible sobre los productos, sus precios, cantidades disponibles y pedidos mínimos. Sin embargo, manifestó que también le resultaría útil consultar información adicional del proveedor, como su RUC y su identificación comercial, antes de realizar una compra. La ausencia de estos datos en las tarjetas observadas limita la información disponible para evaluar al proveedor durante la selección de productos.
+
+![Evidencia del catálogo comercial](../assets/entrevistas/HeuristicaCliente_Catalogo.png)
+
+**Recomendación:**
+
+Incorporar una opción que permita consultar información comercial adicional del proveedor desde el catálogo, incluyendo su RUC y nombre comercial o identificación correspondiente. Esta información podría presentarse en una vista complementaria para evitar sobrecargar visualmente las tarjetas de productos.
+
+**PROBLEMA #2: Dificultad inicial para comprender el término "Trazabilidad"**
+
+**Severidad:** 2
+
+**Heurística afectada:** Usability – Correspondencia entre el sistema y el mundo real.
+
+**Problema:**
+
+Durante la consulta del pedido registrado, el entrevistado preguntó por el significado del término "Trazabilidad", por lo que fue necesaria una explicación por parte del entrevistador. Una vez comprendida su finalidad, reconoció la utilidad de esta funcionalidad para conocer las diferentes etapas por las que atraviesa su pedido. Esto evidencia una oportunidad de mejora en la terminología empleada para facilitar su comprensión por parte de usuarios que no están familiarizados con conceptos técnicos del proceso logístico.
+
+![Evidencia de la pantalla de trazabilidad](../assets/entrevistas/HeuristicaCliente_Trazabilidad.png)
+
+**Recomendación:**
+
+Complementar el término "Trazabilidad" con una descripción breve que explique su finalidad, por ejemplo, "Consulta las etapas de tu pedido desde la cosecha hasta la entrega y facturación". De esta manera, se conserva la terminología del dominio y se facilita su comprensión.
+
+**PROBLEMA #3: Falta de especificación del tipo de comprobante de pago en la etapa de facturación**
+
+**Severidad:** 2
+
+**Heurística afectada:** Usability – Visibilidad del estado del sistema.
+
+**Problema:**
+
+Al revisar la línea de tiempo del pedido, el entrevistado identificó la etapa denominada "Facturado" y manifestó interés en conocer qué tipo de comprobante de pago emitiría el proveedor o distribuidor. Debido a que el pedido había sido registrado recientemente, la etapa de facturación todavía se encontraba pendiente. La observación se relaciona con la necesidad de disponer de información más específica sobre el comprobante cuando este sea emitido, y no con un funcionamiento incorrecto del estado actual del pedido.
+
+![Evidencia de la etapa de facturación en la trazabilidad](../assets/entrevistas/HeuristicaCliente_Trazabilidad.png)
+
+**Recomendación:**
+
+Incorporar información complementaria que permita identificar el tipo de comprobante de pago asociado al pedido cuando este haya sido emitido, diferenciando entre boleta y factura según corresponda. Asimismo, mantener una indicación clara cuando la emisión del comprobante todavía se encuentre pendiente.
+
+**PROBLEMA #4: Uso de una etiqueta comercial que puede generar ambigüedad según el tipo de contribuyente**
+
+**Severidad:** 2
+
+**Principio afectado:** Inclusive Design – Considerar la situación del usuario.
+
+**Problema:**
+
+Durante la revisión del perfil comercial, el entrevistado manifestó que el campo denominado "Razón social" podría generar confusión entre usuarios registrados como personas naturales con negocio y aquellos constituidos como personas jurídicas. Si bien consideró adecuados los datos solicitados por la aplicación, recomendó emplear una denominación que contemple diferentes modalidades de formalización comercial.
+
+![Evidencia del perfil comercial](../assets/entrevistas/HeuristicaCliente_Perfil.png)
+
+**Recomendación:**
+
+Reemplazar la etiqueta "Razón social" por una denominación más general, como "Nombre o razón social", que permita identificar al titular del negocio independientemente de su tipo de contribuyente. Complementariamente, se podría incorporar un texto de ayuda que explique qué información debe ingresar el usuario según su situación comercial.
+
+**Conclusión de la evaluación**
+
+La sesión de validación permitió identificar una percepción favorable respecto a las funcionalidades principales de FruitLogix para el segmento de Clientes Comerciales, especialmente en la gestión de compras y la consulta del estado de los pedidos. Las oportunidades de mejora identificadas se relacionan principalmente con la disponibilidad de información comercial, la comprensión de términos del dominio y la adaptación de las etiquetas de la interfaz a diferentes perfiles de usuario.
+
+Los hallazgos obtenidos no impidieron al participante registrar su pedido y continuar explorando la aplicación. Por ello, se consideran problemas menores y recomendaciones que pueden contribuir al perfeccionamiento de la experiencia de usuario en futuras iteraciones del producto.
+
+

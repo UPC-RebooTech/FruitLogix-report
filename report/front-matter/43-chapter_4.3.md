@@ -56,15 +56,15 @@ URL de las entrevistas: https://drive.google.com/file/d/1w0Mo4FoCXfyr-G8KAebsLMf
 
 
 | Campo | ![Entrevista 1](../assets/entrevistas/EntrevistaValidacion_Sebastian.png) <br/>Entrevista 1 |
-|---|---|
-| **Nombre** | Sebastián Isaac Delgado Villanueva |
-| **Edad** | 21 años |
-| **Distrito** | Miraflores |
-| **Fecha** | 28/11/2026 |
-| **Entrevistador** | César Marín |
-| **Timing de inicio** | 00:00:00 (grabación original) |
-| **Duración** | 23 minutos y 46 segundos |
-| **Enlace del video** | Pendiente de incorporación |
+|---|---------------------------------------------------------------------------------------------|
+| **Nombre** | Sebastián Isaac Delgado Villanueva                                                          |
+| **Edad** | 21 años                                                                                     |
+| **Distrito** | Miraflores                                                                                  |
+| **Fecha** | 28/11/2026                                                                                  |
+| **Entrevistador** | César Marín                                                                                 |
+| **Timing de inicio** | 34:42                                                                                       |
+| **Duración** | 12 minutos y 25 segundos                                                                    |
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=hD7Z1tmiJGhF6f-g                                                                 |
 
 **Resumen – Sebastián Isaac Delgado Villanueva**
 
@@ -101,6 +101,25 @@ Finalmente, el entrevistado calificó con 4 de 5 la claridad y facilidad del pro
 **Resumen – Sheila Rosales**
 
 Durante la entrevista realizada a Sheila Rosales, productora agrícola de 42 años, se validaron tanto la Landing Page de FruitLogix como la aplicación móvil orientada a productores. Respecto a la Landing Page, Sheila destacó que cuenta con una interfaz limpia y seria que transmite claramente la propuesta de valor de la plataforma, explicando de forma sencilla cómo conecta directamente a los fundos con los compradores y destacando la visibilidad de los botones para ingresar o registrarse. Posteriormente, al interactuar con la aplicación, indicó que el panel principal y el detalle de cada orden presentan de manera clara los datos operativos necesarios (kilos solicitados, calibres y notas de frío) para aceptar pedidos sin confusiones, valorando especialmente el canal de mensajería vinculado a cada orden frente a los chats sueltos de WhatsApp o llamadas tradicionales. Finalmente, dejó como sugerencia incorporar una opción para ajustar o contraofertar cantidades cuando el stock disponible en almacén sea menor al pedido solicitado, calificando tanto la claridad del flujo como la utilidad del chat logístico con el puntaje máximo (5/5).
+
+| Campo | ![Entrevista 2](../assets/entrevistas/entrevista_validacion_sebastian1.png) <br/>Entrevista 2 |
+|---|---|
+| **Nombre** | Fabricio Enríquez Bravo |
+| **Edad** | 20 años |
+| **Distrito** | San Miguel, Lima |
+| **Fecha** | 29/11/2026 |
+| **Entrevistador** | Sebastián Josué Cochachi Chagua |
+| **Duración** | 13 minutos y 2 segundos (0:00 - 13:02) |
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv |
+
+**Resumen – Fabricio Enríquez Bravo**
+
+Durante la entrevista realizada a Fabricio Enríquez Bravo, productor agrícola de 20 años residente en San Miguel, Lima, se evaluó la aplicación móvil de FruitLogix orientada al segmento de productores. Al inicio de la sesión, el participante completó el flujo de registro de cuenta y creación de perfil de productor, donde se observó una ligera demora en la respuesta inicial del servidor y surgieron consultas respecto al llenado del nombre del fundo y del identificador fiscal, el cual figuraba en la interfaz con la denominación "RFC".
+
+Posteriormente, tras explorar las pantallas principales de la aplicación, Fabricio señaló que el panel de pedidos pendientes presenta la información de manera rápida y clara, permitiéndole organizar sus horarios diarios de trabajo y programar sus entregas con mayor orden. Asimismo, consideró necesaria y útil la integración de un canal de mensajería dentro de la plataforma para coordinar directamente con el comprador o distribuidor sin depender exclusivamente de llamadas o mensajes externos.
+
+Como oportunidades de mejora, el entrevistado recomendó incorporar un buscador con autocompletado por palabras clave para filtrar rápidamente pedidos cuando exista una alta variedad de solicitudes, habilitar una opción para ajustar o negociar límites de kilogramos cuando el stock disponible sea menor al requerido, e incluir un indicador de conexión en línea junto con un número de contacto de emergencia dentro del chat para atender imprevistos urgentes de despacho.
+
 ### Segmento objetivo: Distribuidores de frutas
 
 
@@ -116,6 +135,22 @@ Durante la entrevista realizada a Sheila Rosales, productora agrícola de 42 añ
 
 Durante la entrevista a Monica Bustinza, distribuidora de frutas de 32 años, se pudo probar tanto la Landing Page de FruitLogix como la aplicación en Jetpack Compose orientada a distribuidores. Respecto a la Landing Page, a Monica le gustó el diseño, y consideró que la información era completa y explicaba adecuadamente lo necesario para operar como distribuidora. Posterior a ello, se mostró la aplicación, frente a la cual Monica respondió que proporciona un flujo claro y rápido, reduciendo errores frente al uso de papeles. Igualmente, dejó sugerencias como añadir un canal de comunicación directa con el productor para consultar detalles específicos por presentaciones de productos antes de seleccionar al proveedor, así como incluir información indispensable respecto al conductor como la configuración de temperatura, hora de llegada y datos personales antes de seleccionarlo.
 
+| Campo | ![Entrevista 2](../assets/entrevistas/entrevista_validacion_sebastian2.png) <br/>Entrevista 2 |
+|---|---|
+| **Nombre** | Ángel Daniel Chuquillanqui Reynoso |
+| **Edad** | 20 años |
+| **Distrito / Ciudad** | Huancayo, Junín |
+| **Fecha** | 29/11/2026 |
+| **Entrevistador** | Sebastián Josué Cochachi Chagua |
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv |
+
+**Resumen – Ángel Daniel Chuquillanqui Reynoso**
+
+Durante la entrevista realizada a Ángel Daniel Chuquillanqui Reynoso, distribuidor de frutas de 20 años de la ciudad de Huancayo, Junín, se validó el flujo de registro e interacción dentro de la aplicación móvil orientada al segmento de distribuidores. El entrevistado creó su cuenta como distribuidor —experimentando únicamente una breve espera inicial por el arranque del servidor— y exploró las secciones de gestión de flota, conductores, órdenes y facturación.
+
+Respecto al panel principal y la bandeja de órdenes, Ángel consideró que la información mostrada es suficiente y está organizada de forma clara, destacando que la separación visual entre conductores, empresas, pedidos y facturas evita confusiones y sobrecarga de información al coordinar múltiples operaciones en simultáneo. De igual manera, valoró que la trazabilidad entre conductor, producto transportado y disponibilidad en fundo ayuda a prevenir tiempos muertos de espera de las unidades de transporte.
+
+Finalmente, el participante enfatizó que resulta indispensable registrar y visualizar de forma obligatoria la confirmación de temperatura de conservación y la placa del camión antes de aprobar o despachar un pedido, dado que el control de la cadena de frío es crítico para evitar el deterioro de la fruta y garantizar confianza en cada entrega.
 
 ### 4.3.3. Evaluaciones según heurísticas
 
@@ -247,4 +282,209 @@ La sesión de validación permitió identificar una percepción favorable respec
 
 Los hallazgos obtenidos no impidieron al participante registrar su pedido y continuar explorando la aplicación. Por ello, se consideran problemas menores y recomendaciones que pueden contribuir al perfeccionamiento de la experiencia de usuario en futuras iteraciones del producto.
 
+#### Segmento objetivo: Productores Agrícolas
 
+**UX Heuristics & Principles Evaluation**
+
+*Usability - Inclusive Design - Information Architecture*
+
+| Campo | Información |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | 1ACC0238 Aplicaciones para Dispositivos Móviles |
+| NRC | 4949 |
+| Auditor | RebooTech – Sebastián Josué Cochachi Chagua |
+| Entrevistado | Fabricio Enríquez Bravo |
+| Aplicación evaluada | FruitLogix – Aplicación móvil para Productores |
+| Fecha de evaluación | 29/11/2026 |
+
+**Tareas a evaluar**
+
+El alcance de la evaluación incluye la revisión de las siguientes tareas:
+
+1. Registro de usuario y creación de perfil como productor agrícola.
+2. Consulta de pedidos pendientes en el panel principal.
+3. Revisión de detalles operativos de los pedidos.
+4. Exploración del canal de mensajería vinculado a las órdenes.
+
+No están incluidas en esta sesión de evaluación las siguientes tareas:
+
+1. Despacho físico efectivo de mercadería en fundo.
+2. Configuración de sensores IoT en almacén.
+3. Evaluación de la Landing Page.
+
+**Escala de severidad**
+
+| Nivel | Descripción |
+|---|---|
+| 1 | Problema superficial: puede ser superado fácilmente por el usuario y no afecta de forma significativa la ejecución de las tareas. |
+| 2 | Problema menor: genera dificultades o incertidumbre durante la interacción y puede requerir una mejora en una siguiente versión. |
+| 3 | Problema mayor: dificulta considerablemente la ejecución de las tareas y requiere una corrección de alta prioridad. |
+| 4 | Problema muy grave: impide al usuario continuar con el uso de la aplicación y requiere una corrección inmediata. |
+
+**Tabla resumen**
+
+| # | Problema | Severidad | Heurística o principio afectado |
+|---|---|---|---|
+| 1 | Uso de término fiscal extranjero ("RFC") y falta de claridad en campos del registro del fundo. | 2 | Usability: Correspondencia entre el sistema y el mundo real. |
+| 2 | Ausencia de búsqueda predictiva por palabras clave en el listado de pedidos. | 2 | Usability: Flexibilidad y eficiencia de uso. |
+| 3 | Falta de opción para ajustar o contraofertar kilogramos ante stock limitado. | 2 | Usability: Control y libertad del usuario. |
+| 4 | Ausencia de indicador de estado en línea y contacto de emergencia en la mensajería. | 1 | Usability: Visibilidad del estado del sistema. |
+
+**Descripción de problemas**
+
+**PROBLEMA #1: Uso de término fiscal extranjero ("RFC") y falta de claridad en campos del registro del fundo**
+
+**Severidad:** 2
+
+**Heurística afectada:** Usability – Correspondencia entre el sistema y el mundo real.
+
+**Problema:**
+
+Durante el flujo de creación de cuenta y configuración del perfil de productor, el entrevistado tuvo dudas sobre qué información ingresar en el campo "Nombre de fundo" (consultando si correspondía a su domicilio o si podía dejarse en blanco) y requirió orientación respecto al campo denominado "RFC", término tributario propio de México que no corresponde al registro fiscal utilizado en el Perú.
+
+![Evidencia del registro de productor](../assets/entrevistas/entrevista_validacion_sebastian1.png)
+
+**Recomendación:**
+
+Adecuar la terminología del formulario al contexto local reemplazando "RFC" por "RUC", e incorporar textos de ayuda (*placeholders* y etiquetas de campo obligatorio u opcional) que orienten claramente al productor durante el registro de su fundo.
+
+**PROBLEMA #2: Ausencia de búsqueda predictiva por palabras clave en el listado de pedidos**
+
+**Severidad:** 2
+
+**Heurística afectada:** Usability – Flexibilidad y eficiencia de uso.
+
+**Problema:**
+
+Al revisar los pedidos pendientes, el entrevistado manifestó que, cuando se acumulan múltiples solicitudes con distintas variedades de fruta, escribir el nombre completo del producto o buscar manualmente ralentiza la gestión operativa.
+
+![Evidencia de la gestión de pedidos del productor](../assets/entrevistas/entrevista_validacion_sebastian1.png)
+
+**Recomendación:**
+
+Implementar un buscador con sugerencias de autocompletado por palabras clave y filtros rápidos por variedad de fruta para agilizar la localización de pedidos.
+
+**PROBLEMA #3: Falta de opción para ajustar o contraofertar kilogramos ante stock limitado**
+
+**Severidad:** 2
+
+**Heurística afectada:** Usability – Control y libertad del usuario.
+
+**Problema:**
+
+Ante escenarios en los que el productor no dispone de la totalidad de kilogramos solicitados de una fruta (como mango o palta), la interfaz prioriza únicamente aceptar o coordinar sin ofrecer un mecanismo estructurado para proponer una cantidad ajustada según el stock real.
+
+![Evidencia del detalle de pedido del productor](../assets/entrevistas/entrevista_validacion_sebastian1.png)
+
+**Recomendación:**
+
+Incorporar en la vista de detalle del pedido una opción explícita de "Ajustar cantidad / Contraofertar" que permita proponer el volumen disponible antes de confirmar la orden.
+
+**PROBLEMA #4: Ausencia de indicador de estado en línea y contacto de emergencia en la mensajería**
+
+**Severidad:** 1
+
+**Heurística afectada:** Usability – Visibilidad del estado del sistema.
+
+**Problema:**
+
+Si bien el entrevistado valoró la mensajería integrada para coordinar con el asesor o distribuidor, señaló que en situaciones urgentes de despacho necesita saber si la otra parte se encuentra conectada o disponer de un número telefónico de emergencia.
+
+![Evidencia de mensajería del productor](../assets/entrevistas/entrevista_validacion_sebastian1.png)
+
+**Recomendación:**
+
+Agregar un indicador visual de disponibilidad en tiempo real ("En línea") en la cabecera del chat y mostrar un número de contacto directo para incidencias críticas de logística.
+
+**Conclusión de la evaluación**
+
+La evaluación permitió confirmar que el flujo principal de visualización de pedidos y comunicación directa resulta claro y aporta valor para la organización diaria del productor agrícola. Las oportunidades de mejora detectadas son de severidad menor o superficial y están orientadas a localizar la terminología tributaria, agilizar la búsqueda de órdenes y brindar mayor flexibilidad en el ajuste de volúmenes y coordinación urgente.
+
+---
+
+#### Segmento objetivo: Distribuidores de frutas
+
+**UX Heuristics & Principles Evaluation**
+
+*Usability - Inclusive Design - Information Architecture*
+
+| Campo | Información |
+|---|---|
+| Carrera | Ingeniería de Software |
+| Curso | 1ACC0238 Aplicaciones para Dispositivos Móviles |
+| NRC | 4949 |
+| Auditor | RebooTech – Sebastián Josué Cochachi Chagua |
+| Entrevistado | Ángel Daniel Chuquillanqui Reynoso |
+| Aplicación evaluada | FruitLogix – Aplicación móvil para Distribuidores |
+| Fecha de evaluación | 29/11/2026 |
+
+**Tareas a evaluar**
+
+El alcance de la evaluación incluye la revisión de las siguientes tareas:
+
+1. Registro de usuario e inicio de sesión como distribuidor.
+2. Consulta general del Dashboard y estado de operaciones.
+3. Exploración de la gestión de flota y asignación de conductores.
+4. Revisión de la bandeja de órdenes y detalle de pedidos.
+5. Consulta de la sección de facturación.
+
+No están incluidas en esta sesión de evaluación las siguientes tareas:
+
+1. Monitoreo GPS en ruta en tiempo real.
+2. Emisión efectiva de comprobantes electrónicos.
+3. Evaluación de la Landing Page.
+
+**Escala de severidad**
+
+| Nivel | Descripción |
+|---|---|
+| 1 | Problema superficial: puede ser superado fácilmente por el usuario y no afecta de forma significativa la ejecución de las tareas. |
+| 2 | Problema menor: genera dificultades o incertidumbre durante la interacción y puede requerir una mejora en una siguiente versión. |
+| 3 | Problema mayor: dificulta considerablemente la ejecución de las tareas y requiere una corrección de alta prioridad. |
+| 4 | Problema muy grave: impide al usuario continuar con el uso de la aplicación y requiere una corrección inmediata. |
+
+**Tabla resumen**
+
+| # | Problema | Severidad | Heurística o principio afectado |
+|---|---|---|---|
+| 1 | Demora en la respuesta inicial del servidor sin retroalimentación detallada de progreso. | 2 | Usability: Visibilidad del estado del sistema. |
+| 2 | Necesidad de destacar datos críticos de transporte y cadena de frío antes de aprobar órdenes. | 2 | Information Architecture: Is it valuable? / Prevención de errores. |
+
+**Descripción de problemas**
+
+**PROBLEMA #1: Demora en la respuesta inicial del servidor sin retroalimentación detallada de progreso**
+
+**Severidad:** 2
+
+**Heurística afectada:** Usability – Visibilidad del estado del sistema.
+
+**Problema:**
+
+Al completar el registro de la cuenta de distribuidor, la aplicación mostró un estado de espera prolongado debido al arranque en frío del servidor en la nube, lo que requirió una explicación verbal por parte del entrevistador para confirmar que el proceso seguía ejecutándose correctamente.
+
+![Evidencia del registro de distribuidor](../assets/entrevistas/entrevista_validacion_sebastian2.png)
+
+**Recomendación:**
+
+Optimizar el tiempo de activación del servicio backend e incorporar indicadores visuales de progreso más informativos durante la autenticación y carga inicial de datos.
+
+**PROBLEMA #2: Necesidad de destacar datos críticos de transporte y cadena de frío antes de aprobar órdenes**
+
+**Severidad:** 2
+
+**Heurística afectada:** Information Architecture – Is it valuable? / Usability – Prevención de errores.
+
+**Problema:**
+
+El entrevistado señaló que para aprobar un pedido con confianza y evitar pérdidas por deterioro de la mercadería es indispensable verificar previamente la placa de la unidad asignada y la confirmación de temperatura de conservación de la fruta.
+
+![Evidencia del detalle de órdenes y flota del distribuidor](../assets/entrevistas/entrevista_validacion_sebastian2.png)
+
+**Recomendación:**
+
+Resaltar como campos obligatorios y visibles en el resumen previo a la aprobación de cada orden tanto la placa del vehículo como el estado de temperatura de conservación y la confirmación de disponibilidad en fundo.
+
+**Conclusión de la evaluación**
+
+La sesión evidenció una alta aceptación de la arquitectura de información de la aplicación para distribuidores, destacando especialmente la separación clara entre flota, conductores, órdenes y facturación, lo cual reduce errores operativos. Las mejoras identificadas se enfocan en optimizar la retroalimentación durante la carga inicial y reforzar la visibilidad de los parámetros de transporte y cadena de frío antes de confirmar un despacho.

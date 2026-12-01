@@ -56,15 +56,15 @@ URL de las entrevistas: https://drive.google.com/file/d/1w0Mo4FoCXfyr-G8KAebsLMf
 
 
 | Campo | ![Entrevista 1](../assets/entrevistas/EntrevistaValidacion_Sebastian.png) <br/>Entrevista 1 |
-|---|---|
-| **Nombre** | Sebastián Isaac Delgado Villanueva |
-| **Edad** | 21 años |
-| **Distrito** | Miraflores |
-| **Fecha** | 28/11/2026 |
-| **Entrevistador** | César Marín |
-| **Timing de inicio** | 00:00:00 (grabación original) |
-| **Duración** | 23 minutos y 46 segundos |
-| **Enlace del video** | Pendiente de incorporación |
+|---|---------------------------------------------------------------------------------------------|
+| **Nombre** | Sebastián Isaac Delgado Villanueva                                                          |
+| **Edad** | 21 años                                                                                     |
+| **Distrito** | Miraflores                                                                                  |
+| **Fecha** | 28/11/2026                                                                                  |
+| **Entrevistador** | César Marín                                                                                 |
+| **Timing de inicio** | 34:42                                                                                       |
+| **Duración** | 12 minutos y 25 segundos                                                                    |
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=hD7Z1tmiJGhF6f-g                                                                 |
 
 **Resumen – Sebastián Isaac Delgado Villanueva**
 

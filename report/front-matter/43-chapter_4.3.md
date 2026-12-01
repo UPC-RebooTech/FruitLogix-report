@@ -52,8 +52,6 @@ Para este segmento, la sesión de validación se enfoca en la experiencia de uso
 ### 4.3.2. Registro de entrevistas
 URL de las entrevistas: https://drive.google.com/file/d/1w0Mo4FoCXfyr-G8KAebsLMfk5TKq_PfO/view?usp=drive_link
 
-Importante: En este enlace se incluye también la entrevista a Robert Otiniano, cliente comercial; quien por motivos internos no llegó a ser documentado en este reporte.
-
 ### Segmento objetivo: Clientes Comerciales
 
 | Campo | ![Entrevista 1](../assets/entrevistas/EntrevistaValidacion_Sebastian.png) <br/>Entrevista 1 |
@@ -89,18 +87,32 @@ Finalmente, el entrevistado calificó con 4 de 5 la claridad y facilidad del pro
 | La información de seguimiento y estado de los pedidos me ayudaría a organizar mejor la recepción de mercadería en mi negocio. | 5/5 | Totalmente de acuerdo |
 
 
-
-### Segmento objetivo: Productores Agrícolas
-
-| Campo | ![Entrevista1](../assets/entrevistas/EntrevistaValidacion_Sheila.PNG) <br/>Entrevista 1  | 
+| Campo | ![Entrevista 2](../assets/entrevistas/EntrevistaValidacion_Robert.png) <br/>Entrevista 2 |
 |---|------------------------------------------------------------------------------------------|
-| **Nombre** | Sheila Rosales                                                                           |                                                                                                                         |
-| **Edad** | 42 años                                                                                  |                                                                                                                                   |
+| **Nombre** | Robert Otiniano Rodriguez                                                                |
+| **Edad** | 40 años                                                                                  |
 | **Distrito** | Trujillo                                                                                 |
 | **Fecha** | 27/11/2026                                                                               |
 | **Entrevistador** | Camila Alizée Otiniano Rosales                                                           |
-| **Duración** | 0:00 - 9:59                                                                              | 
-| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv                                         |
+| **Timing de inicio** | 28:35                                                                                    |
+| **Duración** | 12 minutos y 25 segundos                                                                 |
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=hD7Z1tmiJGhF6f-g                                         |
+
+La entrevista a Robert Otiniano también quedó registrada, sin embargo, por motivos internos ya no se llegó a documentar con tanto detalle. No obstante, la idea general fue que el usuario tuvo una muy buena recepción del producto, y consideró que cumplía muy bien su propósito.
+
+Para mayor detalles, revisar la entrevista en video.
+
+### Segmento objetivo: Productores Agrícolas
+
+| Campo | ![Entrevista1](../assets/entrevistas/EntrevistaValidacion_Sheila.PNG) <br/>Entrevista 1 | 
+|---|-----------------------------------------------------------------------------------------|
+| **Nombre** | Sheila Rosales                                                                          |                                                                                                                         |
+| **Edad** | 42 años                                                                                 |                                                                                                                                   |
+| **Distrito** | Trujillo                                                                                |
+| **Fecha** | 27/11/2026                                                                              |
+| **Entrevistador** | Camila Alizée Otiniano Rosales                                                          |
+| **Duración** | 7 minutos y 41 segundos                                                                 | 
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv                                        |
 
 **Resumen – Sheila Rosales**
 
@@ -134,8 +146,8 @@ Como oportunidades de mejora, el entrevistado recomendó incorporar un buscador 
 | **Distrito** | Lince, Lima                                                                             |   
 | **Fecha**    | 27/11/2026                                                                              |
 | **Entrevistador** | Renzo Alejandro Bojorquez Bustinza                                                      |
-| **Duración** | 13 minutos y 2 segundos (0:00 - 9:28)                                                   | 
-| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv |
+| **Duración** | 9 minutos y 28 segundos (0:00 - 9:28)                                                   | 
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv                                        |
 
 **Resumen – Monica Bustinza**
 

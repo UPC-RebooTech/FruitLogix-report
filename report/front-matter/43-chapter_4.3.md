@@ -52,8 +52,9 @@ Para este segmento, la sesión de validación se enfoca en la experiencia de uso
 ### 4.3.2. Registro de entrevistas
 URL de las entrevistas: https://drive.google.com/file/d/1w0Mo4FoCXfyr-G8KAebsLMfk5TKq_PfO/view?usp=drive_link
 
-### Segmento objetivo: Clientes Comerciales
+Importante: En este enlace se incluye también la entrevista a Robert Otiniano, cliente comercial; quien por motivos internos no llegó a ser documentado en este reporte.
 
+### Segmento objetivo: Clientes Comerciales
 
 | Campo | ![Entrevista 1](../assets/entrevistas/EntrevistaValidacion_Sebastian.png) <br/>Entrevista 1 |
 |---|---------------------------------------------------------------------------------------------|
@@ -91,26 +92,29 @@ Finalmente, el entrevistado calificó con 4 de 5 la claridad y facilidad del pro
 
 ### Segmento objetivo: Productores Agrícolas
 
-| Campo | ![Entrevista1](../assets/entrevistas/EntrevistaValidacion_Sheila.png) <br/>Entrevista 1 |  <br/>Entrevista 2 |  <br/>Entrevista 3 |
-|---|-----------------------------------------------------------------------------|------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| **Nombre** | Sheila Rosales                                                             |                                                           |                                                                |
-| **Edad** | 42 años                                                                     |                                                                 |                                                                   |
-| **Distrito** | Trujillo                                                                       |                                                      |                                                                     |
-| **Duración** | 0:00 - 9:59                                                                |                                                           |                                                          |
+| Campo | ![Entrevista1](../assets/entrevistas/EntrevistaValidacion_Sheila.PNG) <br/>Entrevista 1  | 
+|---|------------------------------------------------------------------------------------------|
+| **Nombre** | Sheila Rosales                                                                           |                                                                                                                         |
+| **Edad** | 42 años                                                                                  |                                                                                                                                   |
+| **Distrito** | Trujillo                                                                                 |
+| **Fecha** | 27/11/2026                                                                               |
+| **Entrevistador** | Camila Alizée Otiniano Rosales                                                           |
+| **Duración** | 0:00 - 9:59                                                                              | 
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv                                         |
 
 **Resumen – Sheila Rosales**
 
 Durante la entrevista realizada a Sheila Rosales, productora agrícola de 42 años, se validaron tanto la Landing Page de FruitLogix como la aplicación móvil orientada a productores. Respecto a la Landing Page, Sheila destacó que cuenta con una interfaz limpia y seria que transmite claramente la propuesta de valor de la plataforma, explicando de forma sencilla cómo conecta directamente a los fundos con los compradores y destacando la visibilidad de los botones para ingresar o registrarse. Posteriormente, al interactuar con la aplicación, indicó que el panel principal y el detalle de cada orden presentan de manera clara los datos operativos necesarios (kilos solicitados, calibres y notas de frío) para aceptar pedidos sin confusiones, valorando especialmente el canal de mensajería vinculado a cada orden frente a los chats sueltos de WhatsApp o llamadas tradicionales. Finalmente, dejó como sugerencia incorporar una opción para ajustar o contraofertar cantidades cuando el stock disponible en almacén sea menor al pedido solicitado, calificando tanto la claridad del flujo como la utilidad del chat logístico con el puntaje máximo (5/5).
 
 | Campo | ![Entrevista 2](../assets/entrevistas/entrevista_validacion_sebastian1.png) <br/>Entrevista 2 |
-|---|---|
-| **Nombre** | Fabricio Enríquez Bravo |
-| **Edad** | 20 años |
-| **Distrito** | San Miguel, Lima |
-| **Fecha** | 29/11/2026 |
-| **Entrevistador** | Sebastián Josué Cochachi Chagua |
-| **Duración** | 13 minutos y 2 segundos (0:00 - 13:02) |
-| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv |
+|---|-----------------------------------------------------------------------------------------------|
+| **Nombre** | Fabricio Enríquez Bravo                                                                       |
+| **Edad** | 20 años                                                                                       |
+| **Distrito** | San Miguel, Lima                                                                              |
+| **Fecha** | 29/11/2026                                                                                    |
+| **Entrevistador** | Sebastián Josué Cochachi Chagua                                                               |
+| **Duración** | 13 minutos y 2 segundos (0:00 - 13:02)                                                        |
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv                                              |
 
 **Resumen – Fabricio Enríquez Bravo**
 
@@ -123,17 +127,23 @@ Como oportunidades de mejora, el entrevistado recomendó incorporar un buscador 
 ### Segmento objetivo: Distribuidores de frutas
 
 
-| Campo | ![Entrevista1](../assets/entrevistas/EntrevistaValidacion_Monica.png) <br/>Entrevista 1 |  <br/>Entrevista 2 |  <br/>Entrevista 3 |
-|---|-----------------------------------------------------------------------------|------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| **Nombre** | Monica Bustinza                                                             |                                                           |                                                                |
-| **Edad** | 32 años                                                                     |                                                                 |                                                                   |
-| **Distrito** | Lince                                                                       |                                                      |                                                                     |
-| **Duración** | 0:00 - 13:12                                                                |                                                           |                                                          |
-
+| Campo        | ![Entrevista1](../assets/entrevistas/EntrevistaValidacion_Monica.png) <br/>Entrevista 1 |
+|--------------|-----------------------------------------------------------------------------------------|
+| **Nombre**   | Monica Bustinza                                                                         |                                                                                                                           
+| **Edad**     | 32 años                                                                                 |                                                                                                                                    
+| **Distrito** | Lince, Lima                                                                             |   
+| **Fecha**    | 27/11/2026                                                                              |
+| **Entrevistador** | Renzo Alejandro Bojorquez Bustinza                                                      |
+| **Duración** | 13 minutos y 2 segundos (0:00 - 9:28)                                                   | 
+| **Enlace del video** | https://youtu.be/xjDSO3xecXI?si=ZeuS8I17sibGnGHv |
 
 **Resumen – Monica Bustinza**
 
-Durante la entrevista a Monica Bustinza, distribuidora de frutas de 32 años, se pudo probar tanto la Landing Page de FruitLogix como la aplicación en Jetpack Compose orientada a distribuidores. Respecto a la Landing Page, a Monica le gustó el diseño, y consideró que la información era completa y explicaba adecuadamente lo necesario para operar como distribuidora. Posterior a ello, se mostró la aplicación, frente a la cual Monica respondió que proporciona un flujo claro y rápido, reduciendo errores frente al uso de papeles. Igualmente, dejó sugerencias como añadir un canal de comunicación directa con el productor para consultar detalles específicos por presentaciones de productos antes de seleccionar al proveedor, así como incluir información indispensable respecto al conductor como la configuración de temperatura, hora de llegada y datos personales antes de seleccionarlo.
+Durante la entrevista a Monica Bustinza, distribuidora de frutas de 32 años, ella pudo probar la aplicación en Jetpack Compose orientada a distribuidores, registrándose y probando las diferentes secciones que la app ofrecía.
+
+Posterior a ello, se mostró la aplicación, frente a la cual Monica respondió que proporciona un flujo claro y rápido, reduciendo errores frente al uso de papeles. Asimismo, comentó que la información del dashboard estaba completa, y que con ello era más que suficiente para tomar sus decisiones del día, destacando también las alertas y avisos importantes que la mantienen al tanto de lo que requiere más atención en aquel momento.
+
+Como oportunidades de mejora, dejó sugerencias como añadir un canal de comunicación directa con el productor para consultar detalles específicos por presentaciones de productos antes de seleccionar al proveedor. Si bien le parecía bien la posibilidad de llamar al número teléfono, igual consideró que un canal de mensajería para el distribuidor sería más conveniente.
 
 | Campo | ![Entrevista 2](../assets/entrevistas/entrevista_validacion_sebastian2.png) <br/>Entrevista 2 |
 |---|---|

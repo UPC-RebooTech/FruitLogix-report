@@ -421,3 +421,187 @@ Para el desarrollo de este segundo sprint, todos los integrantes del equipo mant
 <p align="left">
   <img src="../assets/insights/Team_Collaboration_Insights_Sprint2.png">
 </p>
+
+### 4.2.3. Sprint 3
+El tercer y último sprint del proyecto consolida el cierre técnico y funcional del ecosistema **FruitLogix**. A lo largo de esta iteración final, el equipo se enfocó en realizar las últimas optimizaciones y ajustes de interfaz en la **aplicación móvil nativa en Android (Jetpack Compose)** para **Productores Agrícolas y Distribuidores Comerciales** (sincronización offline, notificaciones push, reportes dinámicos y validación con código QR), culminar íntegramente el desarrollo de la **aplicación multiplataforma en Flutter** para los **Clientes Comerciales** (catálogo filtrado, órdenes, seguimiento de envíos y gestión de pagos), y desplegar ambas aplicaciones en **Firebase App Distribution** para su prueba y validación final con usuarios reales.
+
+#### 4.2.3.1. Sprint Planning 3.
+
+La sesión de Sprint Planning 3 tuvo como objetivo revisar los resultados obtenidos en el segundo sprint, atender las sugerencias recopiladas durante las entrevistas de validación y definir el alcance de cierre del producto. Durante la reunión, se priorizaron las historias de usuario necesarias para completar el flujo comercial en Flutter, afinar la experiencia operativa en Android nativo y preparar los paquetes de distribución en Firebase.
+
+| Campo / Sección | Detalle |
+| :--- | :--- |
+| Sprint # | Sprint 3 |
+| Sprint Planning Background | |
+| Date | 2026-11-05 |
+| Time | 4:00 PM |
+| Location | Google Meet |
+| Prepared By | Otiniano Rosales, Camila Alizée |
+| Attendees (to planning meeting) | Bojórquez Bustinza, Renzo Alejandro / Chavez Bardales, Esteban Eduardo / Cochachi Chagua, Sebastián Josué / Marin Cueva, Cesar Fernando / Otiniano Rosales, Camila Alizée |
+| Sprint Review Summary | En el Sprint 2 se lanzó la versión renovada de la Landing Page (`Fruitlogix-website-v2`), se integraron los flujos de productores y distribuidores con el backend en la app nativa Android y se construyó la estructura inicial de la app multiplataforma en Flutter. Quedaron pendientes el cierre completo de los módulos comerciales y de pagos en Flutter, las optimizaciones finales de sincronización offline y notificaciones en Android, y la publicación de las builds en Firebase App Distribution. |
+| Sprint Retrospective Summary | El equipo destacó la efectividad de la arquitectura híbrida y el flujo de trabajo con ramas `feature/*` y `release/*`. Como puntos de mejora para el cierre, se acordó unificar los criterios visuales de estado en las pantallas de pedidos, optimizar los payloads de los endpoints para mayor fluidez móvil y centralizar la distribución de pruebas mediante Firebase App Distribution. |
+| Sprint 3 Goal | Nuestro enfoque se centra en culminar las funcionalidades finales de la aplicación multiplataforma en Flutter para clientes comerciales, aplicar las últimas mejoras de estabilidad y usabilidad en la aplicación nativa Android para productores y distribuidores, y publicar ambas aplicaciones en Firebase App Distribution.<br>Creemos que esto entregará una solución integral de punta a punta donde productores, distribuidores y clientes comerciales operen sobre un mismo flujo sincronizado de pedidos, trazabilidad y facturación.<br>Esto será confirmado cuando ambas aplicaciones estén desplegadas en Firebase App Distribution, conectadas al backend en producción y validadas exitosamente mediante pruebas con usuarios finales. |
+| Sprint 3 Velocity | El equipo ha establecido un Velocity de 159 Story Points, correspondiente al cierre integral de las historias técnicas y funcionales pendientes en el backlog del producto. |
+| Sum of Story Points | 159 |
+
+#### 4.2.3.2 Aspect Leaders and Collaborators
+
+En esta sección se define la matriz de liderazgo y colaboración (LACX) del Sprint 3, detallando las responsabilidades asumidas por cada integrante del equipo para el cierre técnico, despliegue y validación del proyecto.
+
+Para esta iteración final, los frentes principales abarcan el pulido de la aplicación nativa Android, la culminación del cliente multiplataforma en Flutter, el despliegue en Firebase App Distribution y la validación final del sistema.
+
+| Team Member (Last Name, First Name) | GitHub Username | Android Native (Refinement) | Flutter Multiplatform | Firebase Deployment & QA | Documentation |
+|------------------------------------|----------------|-----------------------------|-----------------------|--------------------------|---------------|
+| Bojórquez Bustinza, Renzo Alejandro | DeterminedSoul7 | C | L | C | C |
+| Chavez Bardales, Esteban Eduardo | ECEB0704 | L | C | C | L |
+| Cochachi Chagua, Sebastian Josue | sebastiancochachi02-cmd | L | C | L | C |
+| Marin Cueva, Cesar Fernando | Cmarin2802 | C | L | C | C |
+| Otiniano Rosales, Camila Alizée | CamilaaAlizee | L | C | C | L |
+
+#### 4.2.3.3 Sprint Backlog 3
+
+El objetivo de este último Sprint se centró en culminar la aplicación multiplataforma en Flutter para clientes comerciales, aplicar los ajustes finales de rendimiento, sincronización offline y notificaciones en la aplicación nativa Android para productores y distribuidores, y publicar ambas aplicaciones en Firebase App Distribution para su validación integral.
+
+Durante esta iteración final, el equipo trabajó de manera coordinada para cerrar todos los flujos operativos, financieros y de trazabilidad del ecosistema FruitLogix.
+
+<div align="center">
+  <img src="../assets/jira/Product_Backlog_Jira_Sprint3.png">
+</div>
+
+Enlace a la herramienta utilizada: [JIRA](https://rebootech-fruitlogix-202620.atlassian.net/jira/software/projects/SCRUM/boards/1/backlog)
+
+A continuación, se detallan las User Stories priorizadas y las tareas asociadas:
+
+| US Id | Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+|---|---|---|---|---|---|---|---|
+| US12 | Ver reportes de calidad dinámicos | SCRUM-57 | US12: Ver reportes de calidad dinámicos | Visualización interactiva de métricas e indicadores de calidad por lote y proveedor. | 5 | Renzo Bojorquez | Done |
+| US44 | Gestionar incidencias operativas | SCRUM-58 | US44: Gestionar incidencias operativas | Flujo de registro, seguimiento y resolución de alertas o novedades durante la operación. | 5 | Esteban Chavez | Done |
+| TS11 | Sincronización de datos en modo offline | SCRUM-59 | TS11: Sincronización de datos en modo offline | Persistencia local y cola de sincronización para operaciones realizadas sin conexión a internet. | 8 | Camila Otiniano | Done |
+| US55 | Sincronización automática de datos offline | SCRUM-60 | US55: Sincronización automática de datos offline | Envío y actualización automática de registros locales al restablecer la conectividad. | 8 | Sebastián Cochachi | Done |
+| TS13 | Configurar servicio de notificaciones push (FCM/APNs) | SCRUM-61 | TS13: Configurar servicio de notificaciones push (FCM/APNs) | Integración de Firebase Cloud Messaging para el envío de notificaciones en tiempo real. | 3 | Esteban Chavez | Done |
+| TS09 | Implementar envío de notificaciones | SCRUM-62 | TS09: Implementar envío de notificaciones | Servicio backend encargado de disparar alertas ante cambios de estado en pedidos y lotes. | 5 | Esteban Chavez | Done |
+| TS21 | Manejo de deep links desde notificaciones push | SCRUM-63 | TS21: Manejo de deep links desde notificaciones push | Enrutamiento directo hacia la pantalla específica del lote u orden al pulsar una notificación. | 3 | Renzo Bojorquez | Done |
+| US58 | Aprobar o rechazar lote desde notificación push | SCRUM-64 | US58: Aprobar o rechazar lote desde notificación push | Acciones rápidas desde la alerta móvil para validar o rechazar lotes de producción. | 5 | Sebastián Cochachi | Done |
+| US19 | Ver dashboard operativo del Productor | SCRUM-65 | US19: Ver dashboard operativo del Productor | Refinamiento final del panel principal con métricas actualizadas de cosecha y pedidos. | 5 | Sebastián Cochachi | Done |
+| US39 | Editar ficha técnica de producto | SCRUM-66 | US39: Editar ficha técnica de producto | Edición completa de especificaciones técnicas, calibres y requerimientos de frío del producto. | 4 | Camila Otiniano | Done |
+| US40 | Eliminar productor de la red | SCRUM-67 | US40: Eliminar productor de la red | Opción administrativa para desvincular productores inactivos del directorio comercial. | 1 | Cesar Marin | Done |
+| US37 | Adjuntar archivos en el chat | SCRUM-68 | US37: Adjuntar archivos en el chat | Soporte para enviar documentos e imágenes dentro del chat contextual de cada orden. | 5 | Renzo Bojorquez | Done |
+| TS14 | Registro y validación de sesión biométrica | SCRUM-69 | TS14: Registro y validación de sesión biométrica | Implementación de seguridad biométrica local mediante huella dactilar o reconocimiento facial. | 3 | Cesar Marin | Done |
+| US59 | Acceso mediante autenticación biométrica | SCRUM-70 | US59: Acceso mediante autenticación biométrica | Inicio de sesión rápido y seguro utilizando las credenciales biométricas del dispositivo. | 3 | Cesar Marin | Done |
+| US36 | Visualizar balance financiero en Dashboard del Cliente | SCRUM-71 | US36: Visualizar balance financiero en Dashboard del Cliente | Tarjetas de resumen con deuda total, saldo vencido y estado financiero en Flutter. | 5 | Camila Otiniano | Done |
+| US42 | Ver KPIs de gestión de productores | SCRUM-72 | US42: Ver KPIs de gestión de productores | Indicadores clave de cumplimiento, volumen entregado y calidad por cada productor. | 5 | Sebastián Cochachi | Done |
+| TS10 | Implementar generación de reportes | SCRUM-73 | TS10: Implementar generación de reportes | Motor de consolidación de datos operativos y comerciales para emisión de reportes. | 5 | Renzo Bojorquez | Done |
+| TS19 | Exportación y compartición nativa de reportes | SCRUM-74 | TS19: Exportación y compartición nativa de reportes | Descarga y envío de reportes generados mediante el menú nativo de compartir del sistema. | 3 | Camila Otiniano | Done |
+| TS22 | Optimizar endpoints con paginación y payloads livianos | SCRUM-75 | TS22: Optimizar endpoints con paginación y payloads livianos | Mejora de rendimiento en las consultas REST mediante paginación y reducción de carga JSON. | 3 | Esteban Chavez | Done |
+| US35 | Calificar servicio de entrega | SCRUM-76 | US35: Calificar servicio de entrega | Sistema de valoración del despacho y atención recibida al finalizar una entrega. | 2 | Cesar Marin | Done |
+| US08 | Filtrar catálogo por categoría y disponibilidad | SCRUM-77 | US08: Filtrar catálogo por categoría y disponibilidad | Filtros dinámicos por tipo de fruta, stock disponible y pedido mínimo en Flutter. | 2 | Renzo Bojorquez | Done |
+| US09 | Guardar productos en lista de favoritos | SCRUM-78 | US09: Guardar productos en lista de favoritos | Marcado rápido de frutas y proveedores frecuentes para agilizar futuras compras. | 2 | Cesar Marin | Done |
+| US11 | Solicitar cotización personalizada | SCRUM-79 | US11: Solicitar cotización personalizada | Formulario para requerir precios especiales por volumen directamente a los proveedores. | 3 | Esteban Chavez | Done |
+| US13 | Configurar alertas de temperatura y humedad | SCRUM-80 | US13: Configurar alertas de temperatura y humedad | Definición de umbrales críticos de cadena de frío para monitoreo de transporte. | 3 | Sebastián Cochachi | Done |
+| US14 | Exportar historial de telemetría a PDF/Excel | SCRUM-81 | US14: Exportar historial de telemetría a PDF/Excel | Exportación de registros históricos de sensores y condiciones de traslado. | 3 | Renzo Bojorquez | Done |
+| US15 | Asignar vehículo y conductor a un despacho | SCRUM-82 | US15: Asignar vehículo y conductor a un despacho | Vinculación de unidad de transporte, placa y chofer responsable a cada orden en ruta. | 3 | Sebastián Cochachi | Done |
+| US16 | Confirmar entrega mediante firma digital o código QR | SCRUM-83 | US16: Confirmar entrega mediante firma digital o código QR | Validación digital en destino mediante lectura de código QR o firma en pantalla. | 3 | Camila Otiniano | Done |
+| US17 | Registrar incidencia en la entrega | SCRUM-84 | US17: Registrar incidencia en la entrega | Reporte inmediato de mermas, retrasos o daños ocurridos durante el transporte. | 3 | Esteban Chavez | Done |
+| US18 | Consultar historial de despachos realizados | SCRUM-85 | US18: Consultar historial de despachos realizados | Bitácora completa de entregas ejecutadas con fechas, responsables y estados finales. | 3 | Sebastián Cochachi | Done |
+| US21 | Registrar nuevo lote de producción | SCRUM-86 | US21: Registrar nuevo lote de producción | Alta y publicación de nuevos lotes agrícolas disponibles para la red comercial. | 3 | Camila Otiniano | Done |
+| US22 | Actualizar estado de un lote | SCRUM-87 | US22: Actualizar estado de un lote | Transición de estados del lote desde cosecha y empaque hasta despacho y entrega. | 2 | Camila Otiniano | Done |
+| US23 | Generar e imprimir etiquetas con código QR | SCRUM-88 | US23: Generar e imprimir etiquetas con código QR | Generación de códigos QR únicos por lote para trazabilidad rápida en campo y almacén. | 3 | Camila Otiniano | Done |
+| US24 | Consultar historial de lotes producidos | SCRUM-89 | US24: Consultar historial de lotes producidos | Visualización histórica de todos los lotes registrados y comercializados por el fundo. | 3 | Esteban Chavez | Done |
+| US25 | Enviar mensajes en el chat de un pedido | SCRUM-90 | US25: Enviar mensajes en el chat de un pedido | Mensajería en tiempo real integrada en el detalle de cada orden comercial. | 3 | Renzo Bojorquez | Done |
+| US26 | Ver historial de mensajes | SCRUM-91 | US26: Ver historial de mensajes | Persistencia y consulta de conversaciones previas vinculadas a cada pedido. | 2 | Cesar Marin | Done |
+| US28 | Configurar preferencias de notificaciones push | SCRUM-92 | US28: Configurar preferencias de notificaciones push | Panel de ajustes para personalizar qué alertas operativas desea recibir cada usuario. | 2 | Renzo Bojorquez | Done |
+| US29 | Visualizar términos y condiciones | SCRUM-93 | US29: Visualizar términos y condiciones | Pantalla informativa con las políticas de uso, privacidad y condiciones comerciales. | 1 | Cesar Marin | Done |
+| US30 | Cerrar sesión de forma segura | SCRUM-94 | US30: Cerrar sesión de forma segura | Cierre de sesión con invalidación de token y limpieza de datos sensibles en caché. | 1 | Sebastián Cochachi | Done |
+| US72 | Línea de tiempo del lote | SCRUM-95 | US72: Línea de tiempo del lote | Vista cronológica detallada de cada hito de trazabilidad desde la cosecha hasta destino. | 5 | Sebastián Cochachi | Done |
+| US66 | Factura automática al recibir | SCRUM-96 | US66: Factura automática al recibir | Emisión automática del comprobante de facturación al confirmarse la recepción del pedido. | 5 | Camila Otiniano | Done |
+| US67 | Nota de crédito propuesta | SCRUM-97 | US67: Nota de crédito propuesta | Generación automática de propuesta de nota de crédito ante mermas o diferencias validadas. | 5 | Sebastián Cochachi | Done |
+| US69 | Resumen de compras por cliente | SCRUM-98 | US69: Resumen de compras por cliente | Consolidado analítico de órdenes, volúmenes adquiridos y montos por cliente comercial. | 3 | Camila Otiniano | Done |
+| US68 | Evolución de precios | SCRUM-99 | US68: Evolución de precios | Gráfico histórico de variación de precios por variedad de fruta para análisis comercial. | 3 | Sebastián Cochachi | Done |
+| US70 | Recordatorios de facturas | SCRUM-100 | US70: Recordatorios de facturas | Notificaciones automáticas de vencimiento próximo de facturas pendientes de pago. | 2 | Camila Otiniano | Done |
+| US73 | Reporte de merma | SCRUM-101 | US73: Reporte de merma | Informe detallado de pérdidas o descuentos por calidad detectados en la cadena logística. | 5 | Sebastián Cochachi | Done |
+
+#### 4.2.3.4 Development Evidence for Sprint Review
+
+Durante el Sprint 3, el cierre técnico del ecosistema **FruitLogix** se gestionó mediante ramas de características (`feature/*`), control de versiones (`release/*`) y flujo continuo (`develop` / `main`) en GitHub a través de tres repositorios clave: la aplicación multiplataforma en Flutter (`Fruitlogix-Multiplatform`) orientada a clientes comerciales, la aplicación móvil nativa en Android (`Fruitlogix-AppMobile`) para productores y distribuidores, y el backend de la plataforma (`Fruitlogix-platform`).
+
+A continuación, se presentan los commits más relevantes asociados al desarrollo de estos tres repositorios en el sprint:
+
+| Repository | Branch | Commit Ids | Commit Message | Commit Message Body | Committed on (Date) |
+|------------|--------|-----------|----------------|---------------------|---------------------|
+| Fruitlogix-Multiplatform | main | 0b3c05fa0548c0c7df922c071694ee520a0c358d | feat(PaymentManagement): new version of payment section connected to te backend |  | 23/11/2026 |
+| Fruitlogix-Multiplatform | develop | 06e06ce5528a45f108d40f56bd4c25d763d3ea89 | feat: adapt client app to the new platform API contract (roles, 401, catalog, profile, delivery events, traceability, real incidents) |  | 24/11/2026 |
+| Fruitlogix-Multiplatform | main | 599931c2533b3bb27039e31114208bd64ce7908a | Merge branch 'release/2.0.2' into main | Integración de la versión de cierre en la rama principal del cliente multiplataforma. | 25/11/2026 |
+| Fruitlogix-AppMobile | develop | 410a0847c55868ce3656d869f12e1ee1e2a07818 | refactor: remove sample data, use only backend data |  | 25/11/2026 |
+| Fruitlogix-AppMobile | main | e293375656f437cbca76f57c9963222e8433f2e3 | Merge branch 'release/3.0.1' into main | Publicación de la versión estable de la aplicación nativa Android tras ajustes finales. | 25/11/2026 |
+| Fruitlogix-platform | develop | 65233b2f0d60faa77e552c245e60cb7291355a8c | feat(orders): producer accept/reject via PATCH /orders/{id}/status; GET /producers/me; remove weather-forecast template |  | 24/11/2026 |
+| Fruitlogix-platform | develop | db3e76ffb69cd08180f51ffe781792b2888f863b | feat(files): Cloudinary image uploads via POST /files and POST /incidents/{id}/evidence |  | 24/11/2026 |
+
+#### 4.2.3.5 Execution Evidence for Sprint Review
+
+En esta sección se presentan evidencias de la ejecución de la aplicación multiplataforma en **Flutter** para clientes comerciales desarrollada y consolidada durante el Sprint 3.
+
+**Figura 1. Panel principal y resumen financiero del cliente comercial (Flutter)**
+
+<div align="center">
+  <img src="../assets/sprint3_flutter/Flutter_Dashboard.png">
+</div>
+
+**Figura 2. Catálogo comercial con filtros, stock disponible y ficha técnica (Flutter)**
+
+<div align="center">
+  <img src="../assets/sprint3_flutter/Flutter_Catalog.png">
+</div>
+
+**Figura 3. Gestión de pedidos, seguimiento de entrega y trazabilidad de lote (Flutter)**
+
+<div align="center">
+  <img src="../assets/sprint3_flutter/Flutter_Orders_Tracking.png">
+</div>
+
+**Figura 4. Módulo de pagos, facturación y gestión financiera (Flutter)**
+
+<div align="center">
+  <img src="../assets/sprint3_flutter/Flutter_Payments.png">
+</div>
+
+
+#### 4.2.3.6 Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 3 se consolidó y amplió la integración entre los clientes móviles y los servicios backend RESTful (`Fruitlogix-platform`) desplegados en Render, incorporando endpoints específicos para el catálogo comercial con validación por roles, trazabilidad completa de lotes y órdenes, gestión de perfiles comerciales con geocercas, facturación, integración con pasarela de pagos y carga de evidencia fotográfica mediante Cloudinary.
+
+Para asegurar una comunicación estandarizada y sin fricciones entre la aplicación multiplataforma en Flutter (`Fruitlogix-Multiplatform`) y la aplicación móvil nativa en Android (`Fruitlogix-AppMobile`), todos los recursos, esquemas JSON, valores enumerados, códigos de estado HTTP y políticas de autorización JWT quedaron documentados formalmente bajo el estándar **OpenAPI (Swagger)**.
+
+- **URL de documentación interactiva (Swagger UI):** [https://rebootech-fruitlogix-api.onrender.com/swagger/index.html](https://rebootech-fruitlogix-api.onrender.com/swagger/index.html)
+
+
+#### 4.2.3.7. Software Deployment Evidence for Sprint Review.
+
+Para el cierre del proyecto en el Sprint 3, la estrategia de despliegue se centró en la publicación de las versiones estables de producción (`release/3.0.1` en Android nativo y `release/2.0.2` en Flutter multiplataforma) a través de **Firebase App Distribution**, permitiendo que tanto los integrantes del equipo como los usuarios finales entrevistados pudieran instalar y probar las aplicaciones directamente en sus dispositivos móviles.
+
+### A. Despliegue de las Aplicaciones Móviles en Firebase App Distribution
+
+Ambas aplicaciones móviles fueron compiladas en modo *release* apuntando a los servicios backend en producción desplegados en Render, y distribuidas mediante **Firebase App Distribution** para facilitar el acceso inmediato a los evaluadores durante las pruebas de validación.
+
+- **Repositorios de código fuente:**
+  - App Nativa (Productor/Distribuidor): GitHub (`Fruitlogix-AppMobile` — rama `main`, versión `3.0.1`)
+  - App Multiplataforma (Clientes Comerciales): GitHub (`Fruitlogix-Multiplatform` — rama `main`, versión `2.0.2`)
+- **Plataforma de distribución:** Firebase App Distribution
+- **Plataforma / Entorno de ejecución:** Android 8.0+ (API Level 26+) / Multiplataforma Dart & Flutter
+- **Tecnologías:** Kotlin / Jetpack Compose y Flutter SDK
+- **URLs de repositorios y artefactos:**
+  - Repositorio App Nativa: [https://github.com/UPC-RebooTech/Fruitlogix-AppMobile.git](https://github.com/UPC-RebooTech/Fruitlogix-AppMobile.git)
+  - Repositorio App Multiplataforma: [https://github.com/UPC-RebooTech/Fruitlogix-Multiplatform.git](https://github.com/UPC-RebooTech/Fruitlogix-Multiplatform.git)
+
+#### Proceso de Despliegue Móvil:
+1. **Integración y Empaquetado:** Tras fusionar las ramas de liberación (`release/3.0.1` y `release/2.0.2`) en `main`, se generaron los paquetes ejecutables (`APK`) conectados al entorno de producción en Render.
+2. **Publicación en Firebase App Distribution:** Los binarios compilados se cargaron en los proyectos correspondientes de Firebase App Distribution, configurando las notas de versión y habilitando los enlaces de descarga para los grupos de prueba.
+3. **Validación con Usuarios Reales:** Los evaluadores descargaron e instalaron los aplicativos desde Firebase para completar los flujos operativos de productores, distribuidores y clientes comerciales durante las sesiones de validación final.
+
+#### 4.2.3.8. Team Collaboration Insights during Sprint
+
+Para la culminación del Sprint 3, todos los integrantes del equipo sostuvieron un ritmo constante de desarrollo, integración y pruebas a través de los repositorios del ecosistema **FruitLogix** (`Fruitlogix-Multiplatform`, `Fruitlogix-AppMobile` y `Fruitlogix-platform`). A continuación, se presentan las métricas de contribución e *insights* de colaboración del equipo en GitHub durante esta iteración final.
+
+<p align="left">
+  <img src="../assets/insights/Team_Collaboration_Insights_Sprint3.png">
+</p>
+

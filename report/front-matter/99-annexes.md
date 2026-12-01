@@ -2,12 +2,15 @@
 
 ## Anexo A. Enlaces de videos
 
-| Entrega | Título                                       | Enlace |
-|:--------|:---------------------------------------------|:--|
-| AV1     | FruitLogix - Needfinding Interviews          | https://shorturl.at/XVT1c |
-| TB1     | FruitLogix - Mobile Applications Prototyping | https://shorturl.at/OXbiR |
- | AV2    | FruitLogix - About The Product               | https://shorturl.at/DyvrR |
-| AV2    | FruitLogix - About The Team                  | https://shorturl.at/Hd2IK  |
+| Entrega | Título                                       | Enlace                                                                                          |
+|:--------|:---------------------------------------------|:------------------------------------------------------------------------------------------------|
+| AV1     | FruitLogix - Needfinding Interviews          | https://shorturl.at/XVT1c                                                                       |
+| TB1     | FruitLogix - Mobile Applications Prototyping | https://shorturl.at/OXbiR                                                                       |
+ | TB2     | FruitLogix - About The Product               | https://youtu.be/uZD-SRziECo?si=6gu7HuJ1pCZOAMQ7                                                |
+| TB2     | FruitLogix - About The Team                  | https://youtu.be/XtcDPxM79rw?si=_oqFsJ--F-o3d0NZ                                                |
+| TB2     | FruitLogix - Validation Interviews           | https://youtu.be/xjDSO3xecXI?si=JDac8LS4jvVbkj5K                                                |
+| TB2     | FruitLogix - Exposición final (respaldo)     | https://youtu.be/7Fg8gMA9Rkk                                              |
+
 ## Anexo B. Enlaces a repositorios y artefactos
 
 | Documento                        | Repositorio             | Enlace                                                             |

@@ -152,6 +152,10 @@
 ### 4.3.   Validation Interviews
 #### 4.3.1. Diseño de entrevistas
 #### 4.3.2. Registro de entrevistas
+#### 4.3.3. Evaluaciones según heurísticas
 ### Conclusiones
+### Video App Validation
+### Video About The Product
+### Video About The Team
 ### Bibliografía
 ### Anexos
